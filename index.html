@@ -41,8 +41,37 @@
     <!-- Vocabulary Section -->
     <section id="vocabulary" class=" p-8">
         <h2 class="text-2xl font-bold text-center">Let's Learn Vocabularies</h2><br>
-        <div id="lessons" class="flex flex-wrap gap-4 justify-center mt-4 "></div>
-        <div id="words" class="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 "></div>
+
+       
+
+        <div id="lessons" class="flex flex-wrap gap-4 justify-center mt-4 "></div> <br>
+
+        <div id="spiner" class="text-2xl font-bold text-center">
+          <span class="loading loading-spinner text-primary"></span>
+          <span class="loading loading-spinner text-secondary"></span>
+          <span class="loading loading-spinner text-accent"></span>
+          <span class="loading loading-spinner text-neutral"></span>
+          <span class="loading loading-spinner text-info"></span>
+          <span class="loading loading-spinner text-success"></span>
+          <span class="loading loading-spinner text-warning"></span>
+          <span class="loading loading-spinner text-error"></span>
+        </div>
+
+        <div id="words" class="mt-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4"></div><br>
+        
+        <div id="status" class="flex p-10 items-center justify-center h-auto bg-gray-100 ">
+
+          <div class="text-center">
+            <div class="w-16 h-16 mx-auto">
+                <img src="assets/alert-error.png" alt="Warning Icon" class="w-full h-full">
+            </div>
+            <p class="text-gray-600 text-sm mt-2">এই Lesson এ এখনো কোন Vocabulary যুক্ত করা হয়নি।</p>
+            <h2 class="text-xl font-semibold mt-1">নেক্সট Lesson এ যান</h2>
+        </div>
+
+
+        </div>
+
     </section>
     
        <!-- FAQ Section -->
