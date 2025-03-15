@@ -80,21 +80,26 @@ const loadLessons = async(category) => {
 
 const lessonLoads = (lessons) => {
     lessons.forEach((lesson) =>{
-       // console.log(lesson);
+        console.log(lesson);
        const loadwords= document.getElementById("words");
 
        const div = document.createElement("div");
+       
        div.innerHTML = `
-       <div class="card bg-neutral text-neutral-content w-96">
-  <div class="card-body items-center text-center">
-    <h2 class="card-title">Cookies!</h2>
-    <p>We are using cookies for no reason.</p>
-    <div class="card-actions justify-end">
-      <button class="btn btn-primary">Accept</button>
-      <button class="btn btn-ghost">Deny</button>
+       
+       <div class=" flex justify-center   ">
+  <div class="bg-gray-200 p-6 rounded-lg  text-center w-96">
+    <h2 class="card-title justify-center ">${lesson.word}</h2>
+    <p>Meaning /Pronounciation</p>
+    <p>${lesson.meaning} / ${lesson.pronunciation}</p>
+    <div class=" flex justify-between mt-4 ">
+      <button class="btn ">ℹ️</button>
+      <button class="btn ">🔊</button>
     </div>
   </div>
 </div>
+
+
        `;
        loadwords.appendChild(div)
 
